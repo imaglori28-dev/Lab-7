@@ -21,13 +21,18 @@ if __name__ == '__main__':
 
     questions = [
         Question("What movie won the Oscar for Best Picture in 1994?", "Forrest Gump"),
-        Question("Who played Pennywise in the 2017 film 'It'?", "Bill Skarsgård"),
-        Question("What was the highest-grossing film of all time in 2020?", "Avatar"),
-        Question("Who directed the film 'Inception'?", "Christopher Nolan"),
+        Question("Who played Pennywise in the 1990 film 'It'?", "Tim Curry"),
         Question("What is the name of the fictional African country in 'Black Panther'?", "Wakanda"),
         Question("What is the name of the wizarding school in 'Harry Potter'?", "Hogwarts"),
-        Question("Who played the character of Jack Sparrow in the 'Pirates of the Caribbean' series?", "Johnny Depp"),
         Question("Who played Lydia in Beetlejuice?", "Winona Ryder"),
+        Question("Which animated film features a lion named Simba? A.Tarzan, B.The Lion King, C.The Jungle Book.", "B.The Lion King"),
+        Question("What is the name of the fictional city in 'The Dark Knight'? A. Gotham City, B.Central City, C.Star City.", "A.Gotham City"),
+        Question("Which movie is about a group of friends who went on a quest to find a treasure map? A.Stand by Me, B.Stranger Things, C.The Goonies", "C.The Goonies"),
+        Question("Who played Joker in the 2008 film 'The Dark Knight?' A.Jared Leto, B.Heath Ledger, C.Jack Nicholson", "B.Heath Ledger"),
+        Question("True or False:The film 'Jurassic Park' was directed by Steven Spielberg", "True. "),
+        Question("True or False:The movie 'Frozen' was released after 'Moana'", "False.")
+          
+        
     ]
 
     random.shuffle(questions)
